@@ -1,5 +1,5 @@
 # Aufgaben
-* [Übersicht der Daten](https://github.com/stefanwebo/HotelReviewSearch/wiki/Uebersicht_der_Daten)
+* [Übersicht der Daten](Uebersicht_der_Daten)
 * [Recherche Forschung Hotelsuchmaschine](Recherche_Forschung)
-* [Mögliche Benutzer]
-* [Mögliche Anfragen und Ergebnisse]
+* [Mögliche Benutzer](Moegliche_Benutzer)
+* [Mögliche Anfragen und Ergebnisse](Moegliche_Anfragen_und_Ergebnisse)
