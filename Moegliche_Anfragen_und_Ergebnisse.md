@@ -1,0 +1,1 @@
+# Was für Suchanfragen und was für Ergebnisse würde man erwarten?
