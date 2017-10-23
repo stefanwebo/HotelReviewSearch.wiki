@@ -64,4 +64,4 @@ Im Verzeichnis [data/user_values](https://github.com/stefanwebo/HotelReviewSearc
                                "pool": $floatOfPoolRating}, 
              "helpfulness": $numberOfHelpfulnessVotes}
 ````
-Im Verzeichnis data/reviews_formatted wurden ein paar reviews für eine bessere Lesbarkeit aufbereitet.
+Im Verzeichnis [data/reviews_formatted](https://github.com/stefanwebo/HotelReviewSearch/tree/master/data/reviews_formatted) wurden ein paar reviews für eine bessere Lesbarkeit aufbereitet.
