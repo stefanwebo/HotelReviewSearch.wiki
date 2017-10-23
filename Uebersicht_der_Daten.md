@@ -59,3 +59,4 @@ Die Keys und deren Datentyp sind folgende:
                                 "restaurant": $floatOfRestaurantRating, 
                                 "pool": $floatOfPoolRating}, 
               "helpfulness": $numberOfHelpfulnessVotes}
+> Hallo Test
