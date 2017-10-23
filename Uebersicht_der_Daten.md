@@ -16,6 +16,7 @@ Die Keys und deren Datentyp sind folgende:
 * "countries"     : $numberOfCountriesVisited
 
 ## review.json
+````
 "name": $hotelNameString, 
 "location": {"continent": $continentstring, 
              "country": $countrystring, 
@@ -59,3 +60,4 @@ Die Keys und deren Datentyp sind folgende:
                                "restaurant": $floatOfRestaurantRating, 
                                "pool": $floatOfPoolRating}, 
              "helpfulness": $numberOfHelpfulnessVotes}
+````
