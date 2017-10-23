@@ -40,7 +40,7 @@
 * Zimmer:2
 * -schmutzig
 
-### Nachweis: Google Auto-Vervollständigung
+## Nachweis: Google Auto-Vervollständigung
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/leipzig_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hotel.png?raw=true)
