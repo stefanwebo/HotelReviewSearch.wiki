@@ -28,5 +28,12 @@
 * Ergebnisse:
 
 
-
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/Leipzig_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hostel.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hotel.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/hotel_rom.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/rom_zentrum.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/bangkok_hostel.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/ägypten_hotel.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/türkei_hotel.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/new_york_hotel.png?raw=true)
