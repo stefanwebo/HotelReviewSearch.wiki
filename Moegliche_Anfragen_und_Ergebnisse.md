@@ -28,7 +28,7 @@
 * Ergebnisse:
 
 
-![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/Leipzig_hostel.png?raw=true)
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/leipzig_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hotel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/hotel_rom.png?raw=true)
