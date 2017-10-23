@@ -8,4 +8,21 @@
   * Dresden Sterne:5
   * Leipzig, 2 Betten, Kühlschrank, Klima
 
+* Suchwörter:
+  * preis:
+    * günstig, schnäppchen
+  * qualität
+    * 5 sterne, 4 sterne
+  * Ort
+    * bahnhof, flughafen, air port, hotel und flug
+  * Ausstattung:
+    * dachterasse, mit pool, mit balkon
+  * familie:
+    * familienzimmer
+  * Pension:
+    * mit frühstück, frühstück, halbpension, vollpension
+  * speziell:
+    * schnorcheln, 
+
+
 * Ergebnisse:
