@@ -1,6 +1,6 @@
-# Was für Suchanfragen und was für Ergebnisse würde man erwarten?
+# Welche Suchanfragen und Ergebnisse würde man erwarten?
 
-* Suchergebnisse:
+### Suchergebnisse:
   * Liste von 10 Hotels, die am besten auf die Suchanfrage zutreffen
   * weitere Hotels auf weiteren Ergebnisseiten
   * 2-4 Zeilen Vorschautext, in dem die gesuchten Wörter hervorgehoben sind
@@ -11,35 +11,36 @@
 
 
 
-* Suchanfragen:
-  * Hostel Leipzig sauber wifi
-  * Berlin kinderfreundlich
-  * berlin zentrum billig
-    * in den Reviews wird da vermutlich eher "preiswert" geschrieben => mapping?
-  * Dresden Sterne:5
-  * Leipzig, 2 Betten, Kühlschrank, Klima
+### Suchanfragen:
+* Hostel Leipzig sauber wifi
+* Berlin kinderfreundlich
+* berlin zentrum billig
+  * in den Reviews wird da vermutlich eher "preiswert" geschrieben => mapping?
+* Dresden Sterne:5
+* Leipzig, 2 Betten, Kühlschrank, Klima
 
-* Suchwörter:
-  * preis:
-    * günstig, schnäppchen
-  * qualität
-    * 5 sterne, 4 sterne
-  * Ort
-    * bahnhof, flughafen, airport, hotel und flug
-  * Ausstattung:
-    * dachterasse, mit pool, mit balkon
-  * zimmer:
-    * familienzimmer, doppelzimmer, einzelzimmer
-  * Pension:
-    * mit frühstück, frühstück, halbpension, vollpension
-  * speziell:
-    * schnorcheln, Korallenriff
+### Suchwörter:
+* preis:
+  * günstig, schnäppchen
+* qualität
+  * 5 sterne, 4 sterne
+* Ort
+  * bahnhof, flughafen, airport, hotel und flug
+* Ausstattung:
+  * dachterasse, mit pool, mit balkon
+* zimmer:
+  * familienzimmer, doppelzimmer, einzelzimmer
+* Pension:
+  * mit frühstück, frühstück, halbpension, vollpension
+* speziell:
+  * schnorcheln, Korallenriff
 
-* Funktionswörter:
-  * Sterne:4
-  * Zimmer:2
-  * -schmutzig
+### Funktionswörter:
+* Sterne:4
+* Zimmer:2
+* -schmutzig
 
+### Nachweis: Google Auto-Vervollständigung
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/leipzig_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hotel.png?raw=true)
