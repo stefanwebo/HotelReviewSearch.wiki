@@ -10,6 +10,7 @@
     * haben bestimmte Suchwörter wie beispielsweise der Städtename einen höheren Einfluss auf das Ranking, als der Anzahl der Sterne?
 
 
+
 * Suchanfragen:
   * Hostel Leipzig sauber wifi
   * Berlin kinderfreundlich
@@ -32,7 +33,12 @@
   * Pension:
     * mit frühstück, frühstück, halbpension, vollpension
   * speziell:
-    * schnorcheln, 
+    * schnorcheln, Korallenriff
+
+* Funktionswörter:
+  * Sterne:4
+  * Zimmer:2
+  * -schmutzig
 
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/leipzig_hostel.png?raw=true)
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hostel.png?raw=true)
