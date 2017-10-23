@@ -1,6 +1,6 @@
 # Welche Suchanfragen und Ergebnisse würde man erwarten?
 
-### Suchergebnisse:
+## Suchergebnisse:
   * Liste von 10 Hotels, die am besten auf die Suchanfrage zutreffen
   * weitere Hotels auf weiteren Ergebnisseiten
   * 2-4 Zeilen Vorschautext, in dem die gesuchten Wörter hervorgehoben sind
@@ -11,7 +11,7 @@
 
 
 
-### Suchanfragen:
+## Suchanfragen:
 * Hostel Leipzig sauber wifi
 * Berlin kinderfreundlich
 * berlin zentrum billig
