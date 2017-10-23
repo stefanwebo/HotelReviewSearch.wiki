@@ -24,3 +24,9 @@
 * dataset crawled from TripAdvisor
 * user interface, query parsing, and indexing system
 * Apache Lucene for indexing and retrieval
+
+## Opinion driven decision support system ([Website](http://kavita-ganesan.com/phd-thesis))
+* Opinion Driven Decision Support System (ODSS), Ganesan, Kavita A. , PhD Thesis, University of Illinois at Urbana-Champaign, 07/2013, (2013)
+* refering to the use of large amounts of online opinions to facilitate business and consumer decision making
+* combine the strengths of search technologies with opinion mining and analysis tools to provide a powerful decision making platform
+* goal of opinion-based search is to help users find entities of interest based on their key requirements
