@@ -1,7 +1,7 @@
 # Was für Suchanfragen und was für Ergebnisse würde man erwarten?
 
 * Suchanfragen:
-  * Leipzig sauber wifi
+  * Hostel Leipzig sauber wifi
   * Berlin kinderfreundlich
   * berlin zentrum billig
     * in den Reviews wird da vermutlich eher "preiswert" geschrieben => mapping?
