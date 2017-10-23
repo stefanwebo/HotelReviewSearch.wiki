@@ -3,11 +3,11 @@
 > Recherche, wer schonmal an Hotelsuche oder Review-Suche im Allgemeinen geforscht hat: nutzen Sie Google Scholar
 
 ## Reiseplattformen mit Suchmaske für Reviews
-* TripAdvisor
+* TripAdvisor: nein
 * Check24 Reisen: nein
 * Ab in den Urlaub (Unister): nein
 * weg.de: nein
-* Opodo: Suche in Stadtteilen, Hotelnamen und Orientierungspunkten, nicht in Bewertungen
+* Opodo: nein
 * Booking.com: nein
 * AirBnb: nein
 
