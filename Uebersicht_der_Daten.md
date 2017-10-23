@@ -14,3 +14,5 @@ Die Keys und deren Datentyp sind folgende:
 * "percentage"    : $numberOfPercentageOfWorldTravelled, 
 * "cities"        : $numberOfCitiesVisited, 
 * "countries"     : $numberOfCountriesVisited
+
+## review.json
