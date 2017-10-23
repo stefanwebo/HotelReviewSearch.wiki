@@ -20,6 +20,6 @@
   * Hostels:
     * Hauptgruppe 17 bis 30
   * Urlaubshotels:
-    * hier wird vermutlich 
+    * hier wird vermutlich bei zunehmendem Alter mehr von Reisebüros gebrauch gemacht
   * Allgemein:
     * Hauptgruppe zwischen 18 und 50 ([Studie über Suchmaschinennutzung in den USA2012](http://www.pewinternet.org/files/old-media/Files/Reports/2012/PIP_Search_Engine_Use_2012.pdf)
