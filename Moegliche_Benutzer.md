@@ -1,5 +1,9 @@
 # Wer wird die Suchmaschine benutzen?
 
+* Man könnte aus den Review-Datensätzen Rückschlüsse auf die Gruppe der möglichen Suchbenutzer bilden:
+  * Altersgruppe
+  * Geschlecht
+
 * Privat / Geschäftlich:
   * Privatpersonen
   * Geschäftsleute auf Dienstreise
