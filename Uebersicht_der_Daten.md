@@ -15,6 +15,8 @@ Die Keys und deren Datentyp sind folgende:
 "cities"        : $numberOfCitiesVisited, 
 "countries"     : $numberOfCountriesVisited
 ````
+Im Verzeichnis data/user_values wurden die Daten der einzelnen Keys für einen Überblick zusammengefasst.
+
 
 ## review.json
 ````
