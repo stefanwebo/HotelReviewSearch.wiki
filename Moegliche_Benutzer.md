@@ -3,6 +3,7 @@
 * Privat / Geschäftlich:
   * Privatpersonen
   * Geschäftsleute auf Dienstreise
+  * vielleicht auch Reisebüros auf der Suche nach guten Hotels, die neu mit in das Angebot aufgenommen werden können
 * Herkunft:
   * vermutlich zum Großteil Menschen aus dem Land des Hotels
   * aber auch Menschen aus aller Welt
@@ -14,5 +15,7 @@
 * Alter:
   * Hostels:
     * Hauptgruppe 17 bis 30
+  * Urlaubshotels:
+    * hier wird vermutlich 
   * Allgemein:
     * Hauptgruppe zwischen 18 und 50 ([Studie über Suchmaschinennutzung in den USA2012](http://www.pewinternet.org/files/old-media/Files/Reports/2012/PIP_Search_Engine_Use_2012.pdf)
