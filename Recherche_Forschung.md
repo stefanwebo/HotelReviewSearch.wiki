@@ -1,1 +1,0 @@
-# Recherche, wer schonmal an Hotelsuche oder Review-Suche im Allgemeinen geforscht hat: nutzen Sie Google Scholar
