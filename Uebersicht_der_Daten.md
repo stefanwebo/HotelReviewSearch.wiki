@@ -15,7 +15,7 @@ Die Keys und deren Datentyp sind folgende:
 "cities"        : $numberOfCitiesVisited, 
 "countries"     : $numberOfCountriesVisited
 ````
-Im Verzeichnis [data/user_values](https://github.com/stefanwebo/HotelReviewSearch/tree/master/data/user_values) wurden die Daten der einzelnen Keys für einen Überblick zusammengefasst.
+Im Verzeichnis [data/user_values](https://github.com/stefanwebo/HotelReviewSearch/tree/master/data/user_values) wurden die Daten der einzelnen Keys für einen Überblick zusammengefasst. Dabei wurden bei age.txt und gender.txt Besonderheiten festgestellt.
 
 
 ## review.json
@@ -64,3 +64,4 @@ Im Verzeichnis [data/user_values](https://github.com/stefanwebo/HotelReviewSearc
                                "pool": $floatOfPoolRating}, 
              "helpfulness": $numberOfHelpfulnessVotes}
 ````
+Im Verzeichnis data/reviews_formatted wurden ein paar reviews für eine bessere Lesbarkeit aufbereitet.
