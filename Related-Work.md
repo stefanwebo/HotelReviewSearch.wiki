@@ -2,7 +2,8 @@
 
 > Recherche, wer schonmal an Hotelsuche oder Review-Suche im Allgemeinen geforscht hat: nutzen Sie Google Scholar
 
-## Reiseplattformen
+## Reiseplattformen mit Suchmaske für Reviews
+* TripAdvisor
 * Check24 Reisen: nein
 * Ab in den Urlaub (Unister): nein
 * weg.de: nein
