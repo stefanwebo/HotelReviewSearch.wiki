@@ -26,3 +26,7 @@
 
 
 * Ergebnisse:
+
+
+
+![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/berlin_hostel.png?raw=true)
