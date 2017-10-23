@@ -15,7 +15,7 @@ Die Keys und deren Datentyp sind folgende:
 "cities"        : $numberOfCitiesVisited, 
 "countries"     : $numberOfCountriesVisited
 ````
-Im Verzeichnis data/user_values wurden die Daten der einzelnen Keys für einen Überblick zusammengefasst.
+Im Verzeichnis [data/user_values](https://github.com/stefanwebo/HotelReviewSearch/tree/master/data/user_values) wurden die Daten der einzelnen Keys für einen Überblick zusammengefasst.
 
 
 ## review.json
