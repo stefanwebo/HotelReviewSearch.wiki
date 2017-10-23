@@ -1,4 +1,5 @@
 > Wenn ich es recht sehe, gibt es das quasi auf keiner der großen Reiseplattformen, oder?
+
 > Recherche, wer schonmal an Hotelsuche oder Review-Suche im Allgemeinen geforscht hat: nutzen Sie Google Scholar
 
 ## Reiseplattformen
