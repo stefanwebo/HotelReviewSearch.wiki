@@ -37,8 +37,8 @@
 
 ### Sprachbefehle:
 * stars => z.B.: stars:4
-* rooms =>  => z.B.: rooms:2
-* - => z.B.: -dirty
+* rooms => z.B.: rooms:2
+* '-' => z.B.: -dirty
 
 ## Nachweis: Google Auto-Vervollständigung
 ![](https://github.com/stefanwebo/HotelReviewSearch/blob/master/wiki/images/leipzig_hostel.png?raw=true)
