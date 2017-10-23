@@ -23,3 +23,6 @@
     * hier wird vermutlich bei zunehmendem Alter mehr von Reisebüros gebrauch gemacht
   * Allgemein:
     * Hauptgruppe zwischen 18 und 50 ([Studie über Suchmaschinennutzung in den USA2012](http://www.pewinternet.org/files/old-media/Files/Reports/2012/PIP_Search_Engine_Use_2012.pdf)
+* Grund:
+  * Nutzer legt auf bestimmte Faktoren Wert, die im normalen Suchfilter nicht vorkommen und trifft so Entscheidung für ein Hotel, z.B. vegetarian food, pet friendly, childrens playground
+  * Nutzer möchte bestimmte Gegebenheiten vermeiden und sucht vor der Buchung nach Stichworten in den Bewertungen, z.B. no air conditioning, loud children, dirty room
