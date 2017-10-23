@@ -14,11 +14,11 @@
   * qualität
     * 5 sterne, 4 sterne
   * Ort
-    * bahnhof, flughafen, air port, hotel und flug
+    * bahnhof, flughafen, airport, hotel und flug
   * Ausstattung:
     * dachterasse, mit pool, mit balkon
-  * familie:
-    * familienzimmer
+  * zimmer:
+    * familienzimmer, doppelzimmer, einzelzimmer
   * Pension:
     * mit frühstück, frühstück, halbpension, vollpension
   * speziell:
